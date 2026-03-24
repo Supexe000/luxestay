@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeStay — Premium Apartment Rentals</title>
+  <meta name="description" content="Discover handpicked luxury apartments for short and long stays. Modern, minimal, and premium living spaces awaiting you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span>LuxeStay</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#apartments">Listings</a></li>
+        <li><a href="#details">Gallery</a></li>
+        <li><a href="#map">Location</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+        <a href="#contact" class="btn btn-primary nav-cta">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero_exterior.png" alt="Luxury apartment exterior" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content animate-fade-up">
+      <span class="hero-badge">✦ Premium Living Spaces</span>
+      <h1 class="hero-title">Find Your<br /><em>Perfect Stay</em></h1>
+      <p class="hero-sub">Curated luxury apartments with world-class amenities.<br/>Your dream home, ready when you are.</p>
+      <div class="hero-cta-group">
+        <a href="#apartments" class="btn btn-primary btn-lg">Explore Listings</a>
+        <a href="#details" class="btn btn-ghost btn-lg">View Gallery</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Apartments</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Cities</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ APARTMENTS ═══ -->
+  <section class="section apartments-section" id="apartments">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-badge">Our Listings</span>
+        <h2 class="section-title">Handpicked <em>Luxury Stays</em></h2>
+        <p class="section-sub">Each apartment is vetted for quality, comfort, and style.</p>
+      </div>
+
+      <div class="filters animate-fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="modern">Modern</button>
+        <button class="filter-btn" data-filter="minimal">Minimal</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="cozy">Cozy</button>
+      </div>
+
+      <div class="apartments-grid" id="apartmentsGrid">
+
+        <!-- Card 1 -->
+        <article class="apt-card animate-fade-up" data-style="modern" data-index="0">
+          <div class="card-img-wrap">
+            <img src="images/apt1_modern.png" alt="Modern Studio Apartment" loading="lazy" />
+            <div class="card-badge badge-modern">Modern</div>
+            <div class="card-overlay">
+              <button class="btn btn-ghost btn-sm view-details-btn" data-apt="0">View Details</button>
+            </div>
+            <button class="wishlist-btn" aria-label="Save to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">The Nordic Studio</h3>
+              <div class="card-price"><span>$180</span>/night</div>
+            </div>
+            <p class="card-location">📍 Downtown Manhattan, NY</p>
+            <p class="card-desc">Sleek Scandinavian-inspired living with floor-to-ceiling windows and a city skyline view. Perfect for professionals.</p>
+            <div class="card-meta">
+              <span class="meta-item">🛏 1 Bed</span>
+              <span class="meta-item">🚿 1 Bath</span>
+              <span class="meta-item">📐 720 sqft</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-rating">★★★★★ <span>5.0</span></div>
+              <a href="#contact" class="btn btn-primary btn-sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="apt-card animate-fade-up" data-style="minimal" data-index="1">
+          <div class="card-img-wrap">
+            <img src="images/apt2_minimal.png" alt="Minimal Zen Apartment" loading="lazy" />
+            <div class="card-badge badge-minimal">Minimal</div>
+            <div class="card-overlay">
+              <button class="btn btn-ghost btn-sm view-details-btn" data-apt="1">View Details</button>
+            </div>
+            <button class="wishlist-btn" aria-label="Save to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">Zen Retreat</h3>
+              <div class="card-price"><span>$145</span>/night</div>
+            </div>
+            <p class="card-location">📍 West Side, Los Angeles, CA</p>
+            <p class="card-desc">A tranquil Japanese-inspired sanctuary with soft neutral tones, natural materials, and a serene atmosphere.</p>
+            <div class="card-meta">
+              <span class="meta-item">🛏 1 Bed</span>
+              <span class="meta-item">🚿 1 Bath</span>
+              <span class="meta-item">📐 650 sqft</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-rating">★★★★★ <span>4.9</span></div>
+              <a href="#contact" class="btn btn-primary btn-sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="apt-card animate-fade-up" data-style="luxury" data-index="2">
+          <div class="card-img-wrap">
+            <img src="images/apt3_luxury.png" alt="Luxury Penthouse" loading="lazy" />
+            <div class="card-badge badge-luxury">Luxury</div>
+            <div class="card-overlay">
+              <button class="btn btn-ghost btn-sm view-details-btn" data-apt="2">View Details</button>
+            </div>
+            <button class="wishlist-btn" aria-label="Save to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">The Gold Penthouse</h3>
+              <div class="card-price"><span>$650</span>/night</div>
+            </div>
+            <p class="card-location">📍 Upper East Side, New York</p>
+            <p class="card-desc">An opulent penthouse retreat with panoramic city views, velvet furnishings, and crystal chandeliers. Pure indulgence.</p>
+            <div class="card-meta">
+              <span class="meta-item">🛏 3 Beds</span>
+              <span class="meta-item">🚿 2 Baths</span>
+              <span class="meta-item">📐 2,100 sqft</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-rating">★★★★★ <span>5.0</span></div>
+              <a href="#contact" class="btn btn-primary btn-sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="apt-card animate-fade-up" data-style="cozy" data-index="3">
+          <div class="card-img-wrap">
+            <img src="images/apt4_cozy.png" alt="Cozy Bohemian Apartment" loading="lazy" />
+            <div class="card-badge badge-cozy">Cozy</div>
+            <div class="card-overlay">
+              <button class="btn btn-ghost btn-sm view-details-btn" data-apt="3">View Details</button>
+            </div>
+            <button class="wishlist-btn" aria-label="Save to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">Boho Garden Hideaway</h3>
+              <div class="card-price"><span>$120</span>/night</div>
+            </div>
+            <p class="card-location">📍 Brooklyn, New York</p>
+            <p class="card-desc">A warm, bohemian-style apartment filled with plants, rattan accents, and earthy tones. A true home away from home.</p>
+            <div class="card-meta">
+              <span class="meta-item">🛏 2 Beds</span>
+              <span class="meta-item">🚿 1 Bath</span>
+              <span class="meta-item">📐 900 sqft</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-rating">★★★★☆ <span>4.8</span></div>
+              <a href="#contact" class="btn btn-primary btn-sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ DETAILS GALLERY ═══ -->
+  <section class="section details-section" id="details">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-badge">Inside Look</span>
+        <h2 class="section-title">Explore Every <em>Corner</em></h2>
+        <p class="section-sub">Photorealistic interiors crafted for the discerning traveler.</p>
+      </div>
+
+      <div class="gallery-grid animate-fade-up">
+        <div class="gallery-item gallery-feat">
+          <img src="images/detail_living.png" alt="Luxury living room" loading="lazy" />
+          <div class="gallery-caption">
+            <h4>Living Room</h4>
+            <p>Cream linen sectionals, herringbone oak floors, and gallery walls that inspire.</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/detail_bedroom.png" alt="Master bedroom" loading="lazy" />
+          <div class="gallery-caption">
+            <h4>Master Bedroom</h4>
+            <p>Cloud-soft king beds with curated linens and morning light.</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/detail_kitchen.png" alt="Modern kitchen" loading="lazy" />
+          <div class="gallery-caption">
+            <h4>Gourmet Kitchen</h4>
+            <p>Marble counters, brass hardware, and chef-grade appliances.</p>
+          </div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <img src="images/detail_bathroom.png" alt="Luxury bathroom" loading="lazy" />
+          <div class="gallery-caption">
+            <h4>Spa Bathroom</h4>
+            <p>Freestanding tubs, rainfall showers, and hotel-grade towels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ AMENITIES ═══ -->
+  <section class="section amenities-section">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-badge">What's Included</span>
+        <h2 class="section-title">World-Class <em>Amenities</em></h2>
+      </div>
+      <div class="amenities-grid animate-fade-up">
+        <div class="amenity-card"><span class="amenity-icon">🏊</span><span>Rooftop Pool</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🏋️</span><span>Private Gym</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🔒</span><span>24/7 Security</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🚗</span><span>Valet Parking</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🌐</span><span>Ultra-Fast WiFi</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🍳</span><span>Gourmet Kitchen</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🌿</span><span>Terrace Garden</span></div>
+        <div class="amenity-card"><span class="amenity-icon">🎬</span><span>Home Theater</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ MAP ═══ -->
+  <section class="section map-section" id="map">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <span class="section-badge">Location</span>
+        <h2 class="section-title">Prime <em>Locations</em></h2>
+        <p class="section-sub">Situated in the heart of the most sought-after neighborhoods.</p>
+      </div>
+      <div class="map-wrapper animate-fade-up">
+        <iframe
+          id="mapFrame"
+          title="LuxeStay Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.11976397304603!3d40.69766374867447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="map-info-card">
+          <h4>📍 New York, NY</h4>
+          <p>Multiple premium properties across Manhattan, Brooklyn & Uptown.</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">Open in Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ SOCIAL ═══ -->
+  <section class="social-strip">
+    <div class="container">
+      <p class="social-label">Follow us for daily inspiration</p>
+      <div class="social-links">
+        <a href="#" class="social-btn instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="#" class="social-btn facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="#" class="social-btn tiktok" aria-label="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          <span>TikTok</span>
+        </a>
+        <a href="https://wa.me/15551234567" class="social-btn whatsapp" aria-label="WhatsApp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ CONTACT ═══ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info animate-fade-up">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Book Your <em>Dream Stay</em></h2>
+          <p>Ready to experience luxury living? Fill out the form or reach us directly via WhatsApp for instant assistance.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-ico">📞</span>
+              <div><strong>Phone</strong><p>+1 (555) 123-4567</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-ico">✉️</span>
+              <div><strong>Email</strong><p>hello@luxestay.com</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-ico">📍</span>
+              <div><strong>Office</strong><p>Manhattan, New York, NY 10001</p></div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/15551234567?text=Hi!%20I'd%20like%20to%20book%20an%20apartment." target="_blank" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24" width="20"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-wrap animate-fade-up">
+          <form class="contact-form" id="contactForm">
+            <h3>Reserve Your Stay</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Doe" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" placeholder="+1 555 000 0000" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" required />
+              </div>
+              <div class="form-group">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="aptType">Apartment Style</label>
+              <select id="aptType">
+                <option value="">Select style...</option>
+                <option value="modern">Modern — The Nordic Studio ($180/night)</option>
+                <option value="minimal">Minimal — Zen Retreat ($145/night)</option>
+                <option value="luxury">Luxury — The Gold Penthouse ($650/night)</option>
+                <option value="cozy">Cozy — Boho Garden Hideaway ($120/night)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <textarea id="message" rows="3" placeholder="Any special requirements or questions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span>Send Booking Request</span>
+              <svg width="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <div class="form-success" id="formSuccess">
+              ✅ Your request has been sent! We'll contact you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo"><span class="logo-icon">⬡</span> LuxeStay</a>
+          <p>Premium apartment rentals for the modern traveler. Luxury, comfort, and style — all in one place.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram" class="footer-social-btn">
+              <svg viewBox="0 0 24 24" width="18"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="footer-social-btn">
+              <svg viewBox="0 0 24 24" width="18"><path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://wa.me/15551234567" aria-label="WhatsApp" class="footer-social-btn" target="_blank">
+              <svg viewBox="0 0 24 24" width="18"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#apartments">Browse Listings</a></li>
+            <li><a href="#details">Gallery</a></li>
+            <li><a href="#map">Location</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Apartment Types</h5>
+          <ul>
+            <li><a href="#apartments">Modern Style</a></li>
+            <li><a href="#apartments">Minimal Zen</a></li>
+            <li><a href="#apartments">Luxury Penthouse</a></li>
+            <li><a href="#apartments">Cozy Bohemian</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li>hello@luxestay.com</li>
+            <li>+1 (555) 123-4567</li>
+            <li>Manhattan, New York</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 LuxeStay. All rights reserved. Crafted with ♥ in New York.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ APARTMENT DETAILS MODAL ═══ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="aptModal">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-gallery" id="modalGallery"></div>
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+  </div>
+
+  <!-- ═══ FLOATING WhatsApp ═══ -->
+  <a href="https://wa.me/15551234567?text=Hi!%20I'd%20like%20to%20know%20more%20about%20your%20apartments." target="_blank" class="fab-whatsapp" aria-label="WhatsApp chat">
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Chat Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
